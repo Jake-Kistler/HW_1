@@ -16,9 +16,48 @@
 #     The test cases below call each search function on node 'S' and node 'A'
 # -----------------------------
 
+figure_one_graph = {
+    'A': ['B', 'E'],
+    'B': ['A', 'C', 'F'],
+    'C': ['B', 'H', 'S'],
+    'D': ['S', 'D'],
+    'E': ['A', 'F', 'I'],
+    'F': ['B','E','J', 'K'],
+    'G': ['N', 'M', 'Q'],
+    'H': ['C', 'K', 'L'],
+    'I': ['E', 'J', 'M'],
+    'J': ['I', 'F', 'K', 'N'],
+    'K': ['F', 'H', 'J', 'L', 'P'],
+    'L': ['H', 'D', 'K', 'Q'],
+    'M': ['G', 'I'],
+    'N': ['J', 'P', 'G'],
+    'P': ['K', 'N'],
+    'Q': ['G', 'L'],
+}
+
+figure_one_heuristic = {
+    'A': 10,
+    'B': 8,
+    'C': 5,
+    'D': 21,
+    'E': 13,
+    'F': 9,
+    'G': 0,
+    'H': 12,
+    'I': 7,
+    'J': 5,
+    'K': 8,
+    'L': 18,
+    'M': 3,
+    'N': 4,
+    'P': 6,
+    'Q': 9
+}
+
 
 def BFS(start: str) -> list:
     # START: Your code here
+    
     return []
     # END: Your code here
 
